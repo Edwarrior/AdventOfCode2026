@@ -3,18 +3,17 @@ from common.ChallengeGrabber import *
 from day1.Day1 import *
 from day2.Day2 import *
 from day3.Day3 import *
+from day4.Day4 import *
 
 def print_argument_error_message():
     print("Error: int argument expected, corresponding to challenge day")
     
-
 def compute_cookie_argument():
     if (len(sys.argv) >= 3):
         challengeGrabber.set_cookie(sys.argv[2])
     else:
         print("Error: cookie expected, get from chrome request")
     
-
 #main
 day = None
 challengeGrabber = ChallengeGrabber()
@@ -31,6 +30,9 @@ if (len(sys.argv) >= 2):
     elif (sys.argv[1]) == "3":
         day = Day3()
         challengeGrabber.set_day("3")
+    elif (sys.argv[1]) == "4":
+        day = Day4()
+        challengeGrabber.set_day("4")
 
 
     else:

@@ -19,3 +19,12 @@ def get_list_of_unique_items_and_count(items):
 
     return(uniqueItemsAndCount)
 
+    def is_out_of_range(self, value, rangeHigh, rangeLow=0):
+        outOfRange = False
+
+        if (value > rangeHigh):
+            outOfRange = True
+        if (value < rangeLow):
+            outOfRange = True
+
+        return outOfRange
