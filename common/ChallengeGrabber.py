@@ -23,13 +23,11 @@ class ChallengeGrabber():
         url = self.partialUrl[:self.dayIndex] + self.day + self.partialUrl[self.dayIndex:]
 
 
-        # response = r.get(url, headers=headers)
-        f = open("input.txt")
-        textFileRead = f.read()
+        response = r.get(url, headers=headers)
+       
+    
 
-
-        # self.challenge_input = response.text.split('\n')
-        self.challenge_input = textFileRead.split('\n')
+        self.challenge_input = response.text.split('\n')
         print("This element has been removed - " + self.challenge_input.pop()) #remove empty element
 
 

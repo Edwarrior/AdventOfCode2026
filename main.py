@@ -4,6 +4,7 @@ from day1.Day1 import *
 from day2.Day2 import *
 from day3.Day3 import *
 from day4.Day4 import *
+from day5.Day5 import *
 
 def print_argument_error_message():
     print("Error: int argument expected, corresponding to challenge day")
@@ -33,6 +34,9 @@ if (len(sys.argv) >= 2):
     elif (sys.argv[1]) == "4":
         day = Day4()
         challengeGrabber.set_day("4")
+    elif (sys.argv[1]) == "5":
+        day = Day5()
+        challengeGrabber.set_day("5")
 
 
     else:
